@@ -20,6 +20,7 @@ uint64_t double_factorial_iterative(uint64_t n) {
     for (uint64_t i = n;; i -= 2) {
         if (i == 0 || i == 1)
             return res;
+            
         res *= i;
     }
     return res;
