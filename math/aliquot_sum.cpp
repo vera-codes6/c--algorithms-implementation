@@ -61,9 +61,9 @@ static void test() {
     assert(math::aliquot_sum(15) == 9);
     // Aliquot sum of 1 is 0
     assert(math::aliquot_sum(1) == 0);
+    
     // Aliquot sum of 97 is 1 (the aliquot sum of a prime number is 1)
     assert(math::aliquot_sum(97) == 1);
-
     std::cout << "All the tests have successfully passed!\n";
 }
 
