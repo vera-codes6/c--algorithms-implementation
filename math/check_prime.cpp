@@ -38,7 +38,8 @@ bool is_prime(int64_t num) {
      * then we will return false. otherwise, true will be returned after the
      * loop terminates at the terminating condition which is i*i <= num
      */
-    if (num <= 1) {
+
+     if (num <= 1) {
         return false;
     } else if (num == 2 || num == 3) {
         return true;
@@ -53,6 +54,7 @@ bool is_prime(int64_t num) {
     }
     return true;
 }
+
 }  // namespace math
 
 /**
