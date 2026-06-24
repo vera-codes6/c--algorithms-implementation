@@ -66,7 +66,6 @@ int gcd(const std::array<int, n> &a) {
   if (check_all_zeros(a)) {
     return -1; // Use std::optional to represent undefined GCD
   }
-
   // divisors can be negative, we only want the positive value
   int result = std::abs(a[0]);
   for (std::size_t i = 1; i < n; ++i) {
