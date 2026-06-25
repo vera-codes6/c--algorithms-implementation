@@ -72,6 +72,7 @@ int gcd(const std::array<int, n> &a) {
     result = gcd_two(result, std::abs(a[i]));
     if (result == 1) {
       break; // Further computations still result in gcd of 1
+      
     }
   }
   return result;
