@@ -50,7 +50,6 @@ T modular_exponentiation(T base, const std::vector<T> &rev_binary_exponent,
     T A = base;
     if (rev_binary_exponent[0] == 1)
         b = base;
-
     for (typename std::vector<T>::const_iterator it =
              rev_binary_exponent.cbegin() + 1;
          it != rev_binary_exponent.cend(); ++it) {
