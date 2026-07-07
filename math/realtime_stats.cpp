@@ -37,7 +37,6 @@ class stats_computer1 {
         Ex += tmp;
         Ex2 += static_cast<double>(tmp) * tmp;
     }
-
     /** return sample mean computed till last sample */
     double mean() const { return K + Ex / n; }
 
