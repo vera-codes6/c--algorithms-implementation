@@ -53,6 +53,7 @@ std::vector<bool> sieve(uint32_t N) {
             }
         }
     }
+    
     return is_prime;
 }
 

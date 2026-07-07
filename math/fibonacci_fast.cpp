@@ -47,7 +47,6 @@ uint64_t fib(uint64_t n) {
                                     " due to limit of 64-bit integers");
         return 0;
     }
-    
     // We do not need temp to be static.
     uint64_t temp = f2;  
     f2 += f1;

@@ -55,7 +55,9 @@ std::vector<uint64_t> N_bonacci(const uint64_t &n, const uint64_t &m) {
         // this is an optimized solution that works in O(M) time and takes O(M)
         // extra space here we use the concept of the sliding window the current
         // term can be computed using the given formula
+        
         a[i] = 2 * a[i - 1] - a[i - 1 - n];
+
     }
     return a;
 }

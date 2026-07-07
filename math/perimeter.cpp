@@ -131,7 +131,6 @@ static void test() {
     float float_length = NAN;     // float length input
     float float_expected = NAN;   // float expected output
     float float_perimeter = NAN;  // float output
-
     double double_length = NAN;     // double length input
     double double_width = NAN;      // double width input
     double double_radius = NAN;     // double radius input

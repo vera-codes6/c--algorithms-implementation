@@ -53,6 +53,7 @@ double fast_power_linear(T a, T b) {
         return 1.0 / fast_power_linear(a, -b);
 
     double result = 1;
+    
     while (b) {
         if (b & 1)
             result = result * a;

@@ -26,7 +26,6 @@ uint64_t imod(uint64_t x, uint64_t y) {
         aux = y * itr + 1;
         itr++;
     } while (aux % x);  // while module aux % x non-zero
-
     return aux / x;
 }
 
