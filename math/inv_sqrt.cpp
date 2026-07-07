@@ -30,7 +30,6 @@ inline T Fast_InvSqrt(T x) {
                                            std::int32_t>::type;
     T y = x;
     T x2 = y * 0.5;
-
     Tint i =
         *reinterpret_cast<Tint *>(&y);  // Store floating-point bits in integer
 

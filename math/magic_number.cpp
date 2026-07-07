@@ -50,13 +50,16 @@ bool magic_number(const uint64_t &n) {
  * @returns void
  */
 static void tests() {
+
     std::cout << "Test 1:\t n=60\n";
     assert(math::magic_number(60) == false);
     std::cout << "passed\n";
 
+
     std::cout << "Test 2:\t n=730\n";
     assert(math::magic_number(730) == true);
     std::cout << "passed\n";
+
 
     std::cout << "Test 3:\t n=0\n";
     assert(math::magic_number(0) == false);

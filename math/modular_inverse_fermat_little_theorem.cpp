@@ -72,6 +72,7 @@ std::int64_t binExpo(std::int64_t a, std::int64_t b, std::int64_t m) {
       res = res * a % m;
     }
     a = a * a % m;
+    
     // Dividing b by 2 is similar to right shift by 1 bit
     b >>= 1;
   }

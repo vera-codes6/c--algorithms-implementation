@@ -31,7 +31,7 @@ uint64_t largestPower(uint32_t n, const uint16_t& p) {
     int x = 0;
 
     // Calculate result
-    while (n) {
+    while (n != 0) {
         n /= p;
         x += n;
     }

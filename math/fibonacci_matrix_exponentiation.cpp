@@ -28,6 +28,7 @@ uint64_t fibo(uint64_t n, uint64_t mod) {
                                                   std::vector<uint64_t>(2, 0));
     std::vector<std::vector<uint64_t>> Identity(2, std::vector<uint64_t>(2, 0));
     n--;
+    
     result[0] = 1, result[1] = 1;
     Identity[0][0] = 1;
     Identity[0][1] = 0;
